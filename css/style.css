@@ -12,6 +12,7 @@
     --dusty-purple: #54456c;
     --deep-violet: #352944;
     --theme-button: #576264;
+    --big-text-color: black;
 }
 
 .dark-mode {
@@ -22,6 +23,7 @@
     --dusty-purple: #9C7BCE;
     --deep-violet: #72529D;
     --theme-button: #919191;
+    --big-text-color: white;
 }
 
 html {
@@ -33,9 +35,10 @@ body{
 }
 
 h1,a {
-    font-family: "DM Mono", monospace;
+    font-family: "Sora", monospace;
     font-weight: 500;
     font-style: normal;
+    color: var(--big-text-color);
 }
 
 p {
@@ -50,6 +53,12 @@ h3,a {
     font-optical-sizing: auto;
     font-weight: 500;
     font-style: normal;
+}
+
+.purple-text{
+    font-family: "DM Mono", monospace;
+    text-transform: uppercase;
+    color: var(--deep-violet);
 }
 
 hr {
@@ -71,19 +80,37 @@ hr {
 }
 
 .large-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
     width: 100%;
-    height: auto;
+    height: fit-content;
     background-color: var(--silver);
+    justify-content: space-between;
+    margin: 100px 0;
+}
+
+.article-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    img {
+        width: 40%;
+        height: auto;
+        border-radius: 10px;
+    }
 }
 /* End containers */
 
 
 
 /* Id elements */
-
 #theme-switcher {
-    width: 40px;
-    height: 40px;
+    width: auto;
+    height: 100%;
     padding: 0px;
     border-radius: 50%;
     background-color: var(--theme-button);
@@ -91,7 +118,18 @@ hr {
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: .3s ease;
 
+    img{
+        height: auto;
+        width: 20px;
+    }
+
+    &:hover{
+        cursor: pointer;
+        transform: scale(1.2);
+        background-color: var(--muted-grey);
+    }
     
 }
 
@@ -113,13 +151,12 @@ hr {
 .navigation {
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items: baseline;
     justify-content: space-between;
     color: var(--muted-grey);
     padding: 20px;
-    gap: 16px;
-    
-    a{
+
+        a{
         cursor: default;
         transition: 0.3s ease;
         color: var(--muted-grey);
@@ -134,6 +171,12 @@ hr {
             }
         }
     }
+    
+    section{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
 
     span{
         color: var(--deep-violet);
@@ -146,10 +189,11 @@ hr {
         gap: 12px;
     }
 
-    img{
-        width: 60px;
-        height: auto;
-    }
-
 }
 /* End of navigation */
+
+/* Media queries */
+@media (min-width: 600px){
+
+}
+/* End of media queries */
