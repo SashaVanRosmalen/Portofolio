@@ -24,6 +24,7 @@
     --deep-violet: #72529D;
     --theme-button: #919191;
     --big-text-color: white;
+    --p-color: rgb(217, 217, 217);
 }
 
 html {
@@ -53,6 +54,7 @@ h1,a {
 p {
     font-family: "Sora", sans-serif;
     font-optical-sizing: auto;
+    color: var(--p-color);
     font-weight: 154;
     font-style: normal;
     width: fit-content;
