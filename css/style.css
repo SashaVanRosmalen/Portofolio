@@ -9,19 +9,22 @@
     --surface: #d5caf5;
     --muted-grey: #4a4a4b;
     --silver: #D8D2E0;
+    --silver-outline: #a9a4b0;
     --dusty-purple: #54456c;
     --deep-violet: #352944;
     --theme-button: #576264;
     --big-text-color: black;
+    --p-color: white;
 }
 
 .dark-mode {
     --background-color: #191820;
     --surface: #292631;
     --muted-grey: #817A8C;
-    --silver: #887a98;
+    --silver: #302041;
+    --silver-outline: #1e112b;
     --dusty-purple: #9C7BCE;
-    --deep-violet: #72529D;
+    --deep-violet: hsl(266, 100%, 71%);
     --theme-button: #919191;
     --big-text-color: white;
     --p-color: rgb(217, 217, 217);
@@ -29,18 +32,24 @@
 
 html {
     scroll-behavior: smooth;
+    height: 100%;
 }
 
 body{
     opacity: 0;
     background-color: var(--background-color);
     animation: fadeIn 0.8s forwards;
+    height: 100%;
 }
 
 @keyframes fadeIn {
     to{
         opacity: 1;
     }
+}
+
+main {
+    flex: 1;
 }
 
 h1,a {
@@ -81,6 +90,7 @@ hr {
     border: 0;
     border-top: 1px solid var(--dusty-purple);
 }
+
 /* End general */
 
 
@@ -91,6 +101,7 @@ hr {
     flex-direction: column;
     margin: 0 auto;
     max-width: 1500px;
+    height: 100%;
 }
 
 .large-container {
@@ -102,6 +113,8 @@ hr {
     background-color: var(--silver);
     justify-content: space-between;
     margin: 100px 0px;
+    padding: 12px;
+    border-radius: 5px;
 }
 
 .article-container {
@@ -120,7 +133,6 @@ hr {
         width: 100%;
         height: auto;
         
-
         img {
             width: 100%;
             height: auto;
@@ -128,6 +140,23 @@ hr {
         }
     }
 }
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    background-color: var(--silver);
+    max-width: 500px;
+    padding: 5px;
+    border: solid var(--silver-outline) 3px;
+    border-radius: 5px;
+
+    gap: 12px;
+    textarea {
+        resize: none;
+    }
+}
+
 /* End containers */
 
 
@@ -204,7 +233,7 @@ hr {
     }
 
     span{
-        color: var(--deep-violet);
+        color: var(--big-text-color);
         font-family: "DM mono", sans-serif;
         font-size: 1.3rem;
     }
@@ -216,6 +245,23 @@ hr {
 
 }
 /* End of navigation */
+
+
+/* Input */
+.input{
+    font-family: "Sora", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.1rem;
+    color: black;
+    font-weight: 200;
+    font-style: normal;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    border: solid var(--silver-outline) 3px;
+    background-color: var(--silver);
+}
+/* End of input */
 
 /* Media queries */
 @media (min-width: 600px){
