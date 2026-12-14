@@ -1,3 +1,4 @@
+// Darkmode function and variables
 let darkmode = localStorage.getItem('dark-mode');
 const themeSwitch = document.getElementById('theme-switcher');
 
@@ -19,3 +20,5 @@ const toggleDarkMode = () => {
 if(darkmode == 'active') enableDarkMode();
 
 themeSwitch.addEventListener('click',toggleDarkMode);
+// End of Darkmode
+

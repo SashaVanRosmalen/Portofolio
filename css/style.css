@@ -14,7 +14,7 @@
     --deep-violet: #352944;
     --theme-button: #576264;
     --big-text-color: black;
-    --p-color: white;
+    --p-color: rgb(40, 39, 39);
 }
 
 .dark-mode {
@@ -91,6 +91,15 @@ hr {
     border-top: 1px solid var(--dusty-purple);
 }
 
+span {
+    text-decoration: underline;
+    color: var(--deep-violet);
+}
+
+
+.logos {
+    width: 50px;
+}
 /* End general */
 
 
@@ -157,6 +166,9 @@ hr {
     }
 }
 
+.text-container {
+    display: flex;
+}
 /* End containers */
 
 
